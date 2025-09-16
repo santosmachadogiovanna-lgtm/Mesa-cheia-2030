@@ -1,0 +1,44 @@
+#nutricionista { 
+  text-align: center;
+}
+
+.nutri-card {
+  background: var(--color-primary-2);
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: 0 auto 40px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.nutri-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 16px;
+}
+
+.faq {
+  text-align: left;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq h4 {
+  color: var(--color-primary-6);
+  font-size: 1.2rem;
+  margin: 20px 0 10px;
+}
+
+.faq ul {
+  margin: 12px 0 24px 20px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.faq ul li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  line-height: 1.5;
+}

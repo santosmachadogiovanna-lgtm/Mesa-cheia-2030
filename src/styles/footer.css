@@ -1,0 +1,15 @@
+footer {
+  background: var(--color-primary-6);
+  color: var(--color-neutral-0);
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 60px;
+}
+
+footer p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+

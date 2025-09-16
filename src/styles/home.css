@@ -1,0 +1,20 @@
+#home {
+  padding-top: 120px; /* para não ficar escondido atrás do header fixo */
+  text-align: center;
+}
+
+#home h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+#home p {
+  max-width: 800px;
+  margin: 0 auto 24px auto;
+}
+
+#home h2 {
+  margin-top: 40px;
+  font-size: 1.8rem;
+}

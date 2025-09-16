@@ -1,0 +1,10 @@
+/* usado para navegação / botões */
+
+.nav-item {
+  transition: 0.3s;
+}
+
+.nav-item.active {
+  font-weight: 700;
+  color: var(--color-primary-2) !important;
+}

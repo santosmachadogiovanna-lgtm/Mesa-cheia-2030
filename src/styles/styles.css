@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+@import url('header.css');
+@import url('home.css');
+@import url('menu.css');
+@import url('nutricionista.css');
+@import url('receitas.css');
+@import url('footer.css');
+
+/* Centralizar textos e imagens principais */
+#home, #about, #donation, #nutricionista, #receitas {
+  text-align: center;
+  margin: 0 auto;
+  max-width: 900px; /* mantém leitura confortável */
+}
+/* Padronizar fotos da equipe */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.team-grid img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%; /* deixa redondinha */
+  object-fit: cover;  /* corta sem distorcer */
+  border: 3px solid #ddd;
+}
+
+.team-grid p {
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+
+:root {
+  --color-primary-1: #f0fff4;
+  --color-primary-2: #c6f6d5;
+  --color-primary-3: #9ae6b4;
+  --color-primary-4: #68d391;
+  --color-primary-5: #48bb78;
+  --color-primary-6: #2f855a;
+
+  --color-neutral-0: #ffffff;
+  --color-neutral-1: #1a202c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-primary-1);
+  color: var(--color-neutral-1);
+  line-height: 1.6;
+}
+
+section {
+  padding: 60px 8%;
+}
+
+h1, h2, h3 {
+  color: var(--color-primary-6);
+  margin-bottom: 16px;
+}
+
+.btn-default {
+  background-color: var(--color-primary-5);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn-default:hover {
+  background-color: var(--color-primary-4);
+}
+
+.img-fluid {
+  max-width: 100%;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.team-grid img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.team-grid p {
+  text-align: center;
+  font-weight: 600;
+  margin-top: 8px;
+}
+/* Ajuste das imagens da equipe */
+#about .team-grid img {
+  width: 160px;       /* todas terão a mesma largura */
+  height: 160px;      /* todas terão a mesma altura */
+  object-fit: cover;  /* corta e centraliza sem distorcer */
+  border-radius: 50%; /* deixa redondinha */
+  border: 3px solid var(--color-primary-5); /* opcional: borda */
+}
+.ajuste-giovanna {
+  transform: scale(0.9); /* diminui em 10% */
+  object-fit: cover;
+}
+/* ============================= */
+/* MOBILE RESPONSIVO */
+/* ============================= */
+@media (max-width: 768px) {
+  /* HEADER */
+  header nav {
+    justify-content: space-between;
+    padding: 12px 20px;
+  }
+
+  #nav_list {
+    display: none; /* esconde menu desktop */
+  }
+
+  #mobile_btn {
+    display: block; /* mostra botão hambúrguer */
+    font-size: 1.8rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  #mobile_menu {
+    display: none;
+    background: var(--color-primary-2);
+    padding: 20px;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+    z-index: 1000;
+    border-radius: 0 0 12px 12px;
+  }
+
+  #mobile_menu ul {
+    list-style: none;
+  }
+
+  #mobile_menu li {
+    margin: 16px 0;
+  }
+
+  #mobile_menu a {
+    font-size: 1.2rem;
+    color: var(--color-neutral-1);
+    text-decoration: none;
+  }
+
+  /* HOME */
+  #home h1 {
+    font-size: 1.8rem;
+  }
+
+  #home p {
+    font-size: 1rem;
+  }
+
+  .img-fluid {
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  /* QUEM SOMOS */
+  .team-grid {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 16px;
+  }
+
+  .team-grid img {
+    width: 120px;
+    height: 120px;
+  }
+
+  /* RECEITAS */
+  #receitas .recipes-grid {
+    grid-template-columns: 1fr; /* 1 card por linha */
+  }
+
+  .recipe-card {
+    padding: 16px;
+  }
+
+  /* TEXTO */
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Ajustes ainda menores (celulares pequenos) */
+  #home h1 {
+    font-size: 1.5rem;
+  }
+
+  .team-grid img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .btn-default {
+    font-size: 0.9rem;
+    padding: 10px 16px;
+  }
+}
+/* MENU MOBILE */
+#mobile_btn {
+  display: none; /* escondido no desktop */
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: var(--color-primary-6);
+}
+
+#mobile_menu {
+  display: none; /* escondido por padrão */
+  position: absolute;
+  top: 60px; /* logo abaixo do header */
+  right: 0;
+  width: 70%;
+  background: var(--color-neutral-0);
+  box-shadow: -2px 0 6px rgba(0,0,0,0.15);
+  border-radius: 8px 0 0 8px;
+  padding: 20px;
+  z-index: 999;
+}
+
+#mobile_menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#mobile_menu li {
+  margin: 15px 0;
+}
+
+#mobile_menu a {
+  text-decoration: none;
+  color: var(--color-neutral-1);
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+#mobile_menu a:hover {
+  color: var(--color-primary-5);
+}
+
+/* Ativo (quando o JS adiciona a classe active) */
+#mobile_menu.active {
+  display: block;
+}
+
+/* Mostra o botão no mobile */
+@media (max-width: 768px) {
+  #mobile_btn {
+    display: block;
+  }
+
+  nav ul {
+    display: none; /* esconde o menu normal */
+  }
+}
+
